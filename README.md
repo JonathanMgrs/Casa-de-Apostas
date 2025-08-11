@@ -1,18 +1,22 @@
-## Getting Started
+## Descrição
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+- Este projeto é um sistema simples de apostas em eventos esportivos ou similares, permitir o cadastro de usuários e eventos, possibilitar que os usuários façam apostas com valores reais virtuais e que o sistema avalie as apostas após o encerramento dos eventos, distribuindo prêmios conforme os resultados.
 
-## Folder Structure
+## Sistemas Utilizados
 
-The workspace contains two folders by default, where:
+- Estruturas de dados (List, Map, Set);
+- Controle de fluxo e interação via console;
+- Orientação a objetos com classes como Usuario, Evento, Aposta e Ranking;
+- Manipulação e validação de dados de entrada;
+- Cálculo simples de premiação.
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+## Sistemas Pendentes
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+- Adicionar sistema de odds para calcular premiações mais realistas;
+- Permitir múltiplas apostas por usuário em eventos diferentes;
+- Implementar filtros para exibir somente eventos abertos ou encerrados;
+- Criar interface gráfica para melhorar a experiência do usuário;
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+## Tecnologias Utilizadas
 
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+- Linguagem de programação: [Java]
